@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaddangi AI | High-Performance Intelligence</title>
+    <style>
+        :root {
+            --bg-color: #050505;
+            --text-color: #e0e0e0;
+            --accent-cyan: #00f0ff;
+            --accent-purple: #7000ff;
+            --terminal-bg: #0a0f14;
+        }
+        
+        body { 
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-color); 
+            margin: 0; 
+            padding: 0; 
+            line-height: 1.6; 
+            overflow-x: hidden;
+        }
+
+        /* Glitch & Glow Effects */
+        .glow-text {
+            color: var(--text-color);
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.3);
+        }
+        
+        header { 
+            padding: 80px 20px 40px; 
+            text-align: center; 
+            background: radial-gradient(circle at 50% -20%, rgba(112, 0, 255, 0.15), transparent 60%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        h1 { 
+            font-size: 4em; 
+            margin: 0; 
+            letter-spacing: -2px;
+            background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        h2 { 
+            font-weight: 300; 
+            font-size: 1.2em; 
+            color: #8892b0; 
+            margin-top: 10px; 
+            letter-spacing: 1px;
+        }
+
+        .container { 
+            max-width: 900px; 
+            margin: 0 auto; 
+            padding: 40px 20px; 
+        }
+
+        /* Terminal Window */
+        .terminal {
+            background-color: var(--terminal-bg);
+            border: 1px solid rgba(0, 240, 255, 0.2);
+            border-radius: 8px;
+            padding: 20px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9em;
+            color: #00ff41;
+            margin-bottom: 50px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            position: relative;
+        }
+
+        .terminal::before {
+            content: "jaddangi-ai@core: ~/swarm-engine $";
+            display: block;
+            color: var(--accent-cyan);
+            margin-bottom: 10px;
+        }
+
+        .terminal-text {
+            border-right: 2px solid #00ff41;
+            white-space: nowrap;
+            overflow: hidden;
+            animation: typing 3s steps(40, end), blink-caret .75s step-end infinite;
+        }
+
+        @keyframes typing { from { width: 0 } to { width: 100% } }
+        @keyframes blink-caret { from, to { border-color: transparent } 50% { border-color: #00ff41; } }
+
+        /* Grid Layout for Tech Specs */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card { 
+            background: rgba(255, 255, 255, 0.02); 
+            border: 1px solid rgba(255, 255, 255, 0.05); 
+            border-radius: 12px; 
+            padding: 30px; 
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-cyan);
+            background: rgba(0, 240, 255, 0.02);
+        }
+
+        .card h3 { 
+            color: var(--accent-cyan); 
+            font-size: 1.3em; 
+            margin-top: 0; 
+            border-bottom: 1px solid rgba(0, 240, 255, 0.1);
+            padding-bottom: 10px;
+        }
+
+        .card p { color: #a8b2d1; font-size: 0.95em; }
+
+        .tag {
+            display: inline-block;
+            background: rgba(112, 0, 255, 0.2);
+            color: #b388ff;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-right: 5px;
+            margin-top: 10px;
+            border: 1px solid rgba(112, 0, 255, 0.4);
+        }
+
+        footer { 
+            text-align: center; 
+            padding: 30px; 
+            color: #666; 
+            font-size: 0.85em; 
+            border-top: 1px solid rgba(255, 255, 255, 0.05); 
+            margin-top: 60px; 
+        }
+
+        a { color: var(--accent-cyan); text-decoration: none; transition: text-shadow 0.3s; }
+        a:hover { text-shadow: 0 0 8px var(--accent-cyan); }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="glow-text">Jaddangi AI</h1>
+        <h2>Bare-Metal Optimization & High-Performance Intelligence</h2>
+    </header>
+
+    <div class="container">
+        <div class="terminal">
+            <div class="terminal-text">cargo run --release --bin init_swarm_nodes</div>
+            <div style="color: #888; margin-top: 10px; animation: fadeIn 1s 3s forwards; opacity: 0;">
+                [INFO] Bootstrapping Rust math engine... OK<br>
+                [INFO] Initializing neuro-symbolic hyperdimensional nodes... OK<br>
+                [INFO] Nano-swarm architecture active. Awaiting compute...
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-bottom: 40px; color: #a8b2d1; font-size: 1.1em;">
+            <p>We build independent, highly-optimized AI architectures designed to extract massive intelligence from minimal compute resources. No bloat. Just pure, native performance.</p>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Systems-Native AI</h3>
+                <p>We write core AI logic and math engines directly in high-performance systems languages. By bypassing traditional high-overhead layers, we achieve bare-metal hardware utilization even on outdated CPU clusters.</p>
+                <div class="tag">Rust</div>
+                <div class="tag">Low-Level Optimization</div>
+            </div>
+
+            <div class="card">
+                <h3>Nano-Swarm Architecture</h3>
+                <p>Instead of relying on a single massive, compute-heavy model, we deploy distributed nano-models. These lightweight units work collaboratively, making advanced reasoning possible across decentralized edge nodes.</p>
+                <div class="tag">Swarm Intelligence</div>
+                <div class="tag">Edge Inference</div>
+            </div>
+
+            <div class="card">
+                <h3>Neuro-Symbolic Processing</h3>
+                <p>Fusing the adaptability of neural networks with the precision of symbolic logic and computer algebra systems. We focus on architectures capable of advanced mathematical reasoning without requiring vast parameter counts.</p>
+                <div class="tag">Hyperdimensional Computing</div>
+                <div class="tag">CAS Integration</div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 25px; text-align: center; border-color: rgba(112, 0, 255, 0.3);">
+            <h3>Connect With Us</h3>
+            <p>Jaddangi AI is currently in the active development phase of its core intelligence protocols.</p>
+            <p style="margin-top: 20px;">
+                <span style="color: #8892b0;">Location:</span> Andhra Pradesh, India<br><br>
+                <a href="venkatandroid10@gmail.com" style="border: 1px solid var(--accent-cyan); padding: 10px 20px; border-radius: 4px; display: inline-block; margin-top: 10px;">Contact Founder</a>
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Jaddangi AI. Bootstrapped with efficiency.</p>
+    </footer>
+
+</body>
+</html>
